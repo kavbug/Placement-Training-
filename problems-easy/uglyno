@@ -1,0 +1,27 @@
+import java.util.*;
+class main{
+    public static void main(String[] args){
+        Scanner s=new Scanner(System.in);
+        System.out.print("Enter no. to get factors: ");
+        int n=s.nextInt();
+        int l=0;
+        for(int i=2;i<n;i++){
+            if(n%i==0){
+                if((i%2==0||i%3==0||i%5==0)){
+                    l=1;
+                }
+                else{
+                    l=0;
+                    System.out.print("Not a Ugly number");
+                    return;
+                }
+            }
+        }
+        if(l==1){
+            System.out.print("Ugly number");
+        }
+        else{
+            System.out.print("Not a Ugly number");
+        }
+    }
+}
