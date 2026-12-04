@@ -1,0 +1,29 @@
+import java.util.*;
+class main{
+    public static void main(String[] args){
+        Scanner s=new Scanner(System.in);
+        System.out.print("Enter no. to check if armstrong: ");
+        int n=s.nextInt();
+        int u=n;
+        int d=0,l=n,c=0;
+        while(l>0){
+            l/=10;
+            c++;
+        }
+        while(n>0){
+            int in=n%10;
+            int h=1;
+            for(int i=0;i<c;i++){
+                h*=in;
+            }
+            d+=h;
+            n/=10;
+        }
+        if(d==u){
+            System.out.print("Armstrong Number");
+        }
+        else{
+            System.out.print("Not a Armstrong Number");
+        }
+    }
+}
