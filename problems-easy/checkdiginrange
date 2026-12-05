@@ -1,0 +1,23 @@
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        System.out.println("Enter a and b:");
+        Scanner s=new Scanner(System.in);
+        int a=s.nextInt();
+        int b=s.nextInt();
+        System.out.print("Enter no. to check:");
+        int l=s.nextInt();
+        int c=0;
+        for(int i=a;i<=b;i++){
+            int h=i;
+            while(h>0){
+                int in=h%10;
+                if(in==l){
+                    c++;
+                }
+                h/=10;
+            }
+        }
+        System.out.print(c);
+    }
+}
