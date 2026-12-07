@@ -1,0 +1,30 @@
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner s=new Scanner(System.in);
+        System.out.print("Enter Strings: ");
+        String ai=s.nextLine();
+        String bi=s.nextLine();
+        char[] a=ai.toCharArray();
+        char[] b=bi.toCharArray();
+        for(int i=0;i<a.length;i++){
+            for(int j=0;j<b.length;j++){
+                if(a[i]==b[j]){
+                    a[i]='#';
+                    b[j]='#';
+                    break;
+                }
+            }
+        }
+        for(char p:a){
+            if(p!='#'){
+                System.out.print(p+" ");
+            }
+        }
+        for(char d:b){
+            if(d!='#'){
+                System.out.print(d+" ");
+            }
+        }
+    }
+}
